@@ -1,0 +1,11 @@
+VERSÃO 4
+- Banco expandido de 98 para 336 perguntas originais, distribuídas por 18 matérias.
+- Removidas duplicações exatas e validadas as alternativas/respostas de todas as perguntas.
+- Ordem das alternativas aleatorizada em cada carregamento.
+- Pesquisa textual no banco.
+- Diagramas SVG esquemáticos para cenários de cruzamentos, rotundas, ultrapassagens e passadeiras.
+- Simulador de exame com navegação numerada, voltar atrás, alterar respostas e terminar com perguntas em branco.
+- Caderno de erros mostra a resposta escolhida e a correta.
+- Estatísticas incluem domínio por matéria.
+- Migração dos dados locais V3 e preservação do plano, diagnóstico e histórico.
+- PWA atualizada com ícones, cache offline e versão de cache V4.
